@@ -1,0 +1,86 @@
+{
+  "method": "linear",
+  "common": {
+    "seed": 42
+  },
+  "methods": {
+    "algebra": {
+      "a": 2.0,
+      "b": 1.0,
+      "print_every": 1
+    },
+    "linear": {
+      "epochs": 50,
+      "lr": 0.03,
+      "a": 2.0,
+      "b": 1.0,
+      "print_every": 5
+    },
+    "reinforce": {
+      "episodes": 800,
+      "lr": 0.01,
+      "batch_size": 64,
+      "sigma": 0.2,
+      "print_every": 100
+    },
+    "gan": {
+      "epochs": 1200,
+      "print_every": 200,
+      "batch_size": 64,
+      "z_dim": 4,
+      "lr": 0.001,
+      "solution": 0.5
+    },
+    "gan_point": {
+      "epochs": 1100,
+      "print_every": 200,
+      "batch_size": 64,
+      "z_dim": 1,
+      "lr": 0.001,
+      "a": 2.0,
+      "b": 1.0
+    },
+    "dqn_discrete": {
+      "episodes": 600,
+      "print_every": 50,
+      "lr": 0.001,
+      "gamma": 0.95,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.01,
+      "epsilon_decay": 0.995,
+      "batch_size": 16,
+      "buffer_size": 2000,
+      "target_update": 10,
+      "action_dim": 11
+    },
+    "dqn_general": {
+      "episodes": 800,
+      "print_every": 50,
+      "lr": 0.01,
+      "gamma": 0.95,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.01,
+      "epsilon_decay": 0.995,
+      "batch_size": 32,
+      "buffer_size": 5000,
+      "target_update": 20,
+      "action_dim": 21
+    },
+    "transformer": {
+      "epochs": 800,
+      "num_samples": 10000,
+      "batch_size": 64,
+      "lr": 0.001,
+      "print_every": 50,
+      "test_eq": "02.00x=01.00"
+    },
+    "custom": {
+      "entry_point": "models.custom_example:solve",
+      "runner_id": null,
+      "params_count": 0,
+      "a": 2.0,
+      "b": 1.0,
+      "iterations": 5
+    }
+  }
+}
